@@ -1,0 +1,9 @@
+# Prompts
+
+One line per prompt: what was asked → what Claude did.
+
+## 2026-12-27
+
+- Make a houserules repo and move the house rules from the other repos into it; is that an okay design? → yes; drafted it.
+- Rather a template that new repos copy from, with rules synced back only when I say so; or a recurring GitHub Action? → the template; an Action can't judge which rules fit every project.
+- Made it at tiramochi (public); push to its default branch → pushed the first version.
