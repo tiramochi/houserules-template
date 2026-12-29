@@ -45,6 +45,20 @@ project's `CLAUDE.md` and grow from there: each project's own `CLAUDE.md` is wha
   and disk right away, after a day and after a week, on the server *and* on the device the app is open
   on. Say what grew. Whatever an app opens (sound, timers, connections, files), it closes or rests.
 
+## Tools that run directly on a computer
+For anything run on a real computer without a virtual machine or container around it.
+- **One folder holds everything:** tools, caches, settings and temporary files. No system-wide installs, and
+  nothing in the home folder. Many tools write there by default, so point them back into the folder.
+- **A Python venv only covers Python add-ons.** Other programs go in the same folder too.
+- **Removing it is one choice in the tool itself**, and it's offered at the end. It stops what's still
+  running first, then deletes, then checks that it's really gone before saying so.
+- **Removing also works after a failure:** half installed, crashed or window closed. Dragging the folder to
+  the Trash is the backup plan.
+- **It never deletes the owner's files.** Say where they are, and which leftovers the tool can't remove
+  itself, such as keys, sign-ins and permissions.
+- **Safe to run again:** it continues where it stopped, and gives up with a clear message instead of hanging.
+- **Prove it:** cut it off at a few points, remove it, then look for leftovers in and outside the folder.
+
 ## Every push
 - Push straight to `main`, no branches. **Ask first, unless the owner says "push".**
 - **Add an entry to `CHANGELOG.md`** at the top: date and title, then **Idea / Asked for / Changed** in a
