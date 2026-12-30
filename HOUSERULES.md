@@ -29,6 +29,9 @@ project's `CLAUDE.md` and grow from there: each project's own `CLAUDE.md` is wha
   before saying what it isn't.
 
 ## Apps
+- **Follow Apple's design guide** (the Human Interface Guidelines). Look it up when unsure.
+- **The top of a screen is for something useful.** Never put the app's name or other filler there. Show
+  what helps with what the app is for: what to do next, what's left, where you are.
 - **Phone screens fit without scrolling** (iPhone 393×852 with larger text), except lists. Check every
   language. No text below 12px.
 - **Use the project's colour names**, never raw colour codes.

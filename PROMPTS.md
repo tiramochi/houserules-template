@@ -2,6 +2,10 @@
 
 One line per prompt: what was asked → what Claude did.
 
+## 2026-12-30
+
+- The two new rules from Cachette (Apple's design guide, a useful top of the screen) should go into the house rules → added both under Apps in `HOUSERULES.md`.
+
 ## 2026-12-29
 
 - Make those requirements (self-contained, everything removable, also when it fails midway) a house rule for tools installed directly on a machine without a VM or container → added a section to `HOUSERULES.md`.

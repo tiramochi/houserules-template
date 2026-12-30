@@ -1,5 +1,10 @@
 # Change log
 
+## 2026-12-30 · Apple's design guide, and a useful top of the screen
+- **Idea:** An app's name at the top of a screen tells nobody anything; that spot is worth more.
+- **Asked for:** apps follow Apple's design guide, and the top of a screen shows something useful for what the app is for.
+- **Changed:** two new rules under Apps in `HOUSERULES.md`. They come from Cachette, where "Where to next?" replaced the app's name.
+
 ## 2026-12-29 · Tools that run directly on a computer
 - **Idea:** A tool should leave no trace when it's done, or when it fails halfway.
 - **Asked for:** make "self-contained, and fully removable even after a failure" a house rule for tools installed without a virtual machine or container.
