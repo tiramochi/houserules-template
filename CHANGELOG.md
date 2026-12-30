@@ -1,5 +1,10 @@
 # Change log
 
+## 2026-12-31 · Google's writing rules
+- **Idea:** Docs are easier to follow when every project writes them the same way.
+- **Asked for:** add Google's technical writing rules to the house rules.
+- **Changed:** a new Writing section in `HOUSERULES.md`, with the rules that matter most and where to find the rest. An app's own text still follows Apple's design guide.
+
 ## 2026-12-30 · Apple's design guide, and a useful top of the screen
 - **Idea:** An app's name at the top of a screen tells nobody anything; that spot is worth more.
 - **Asked for:** apps follow Apple's design guide, and the top of a screen shows something useful for what the app is for.

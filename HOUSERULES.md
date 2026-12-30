@@ -20,6 +20,20 @@ project's `CLAUDE.md` and grow from there: each project's own `CLAUDE.md` is wha
 - **Show mockups and options before building anything visual.** Wait for a pick.
 - **Never put secrets or private data in a repo or a chat.**
 
+## Writing
+For docs, guides, reports and slides. In an app's own text, Apple's design guide comes first.
+- **Follow Google's developer documentation style guide** (developers.google.com/style). Look it up when unsure.
+- **Start with what the reader needs:** what the page is for, then the most important point.
+- **Talk to the reader as "you"**, in the present tense, and say who does what: "the app saves the file",
+  not "the file is saved".
+- **One idea per sentence.** Cut words that add nothing. Explain a new term the first time, then keep
+  using the same word for it.
+- **Put the condition first:** "If the test fails, run it again."
+- **Numbered lists for steps in order**, each starting with a verb. Bullets for other lists, tables to compare.
+- **Headings in sentence case.** Buttons and menus in bold, code and file names in `code font`.
+- **Links say where they go**, never "click here". Pictures get a text description.
+- **Dates nobody can misread:** 2026-12-31 or December 31, 2026, never 12/31.
+
 ## Code
 - **Simple code first.** The reader is a beginner: plain and readable over clever or fast. Every
   function and important block gets a one-line comment above it saying what it's for.

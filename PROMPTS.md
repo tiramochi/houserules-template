@@ -2,6 +2,10 @@
 
 One line per prompt: what was asked → what Claude did.
 
+## 2026-12-31
+
+- Add the Google technical writing rules to the house rules template → added a Writing section to `HOUSERULES.md`.
+
 ## 2026-12-30
 
 - The two new rules from Cachette (Apple's design guide, a useful top of the screen) should go into the house rules → added both under Apps in `HOUSERULES.md`.
